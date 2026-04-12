@@ -52,8 +52,8 @@ export const RESULTS = [
 ];
 
 export const CONTACT_CHANNELS = [
-  { name: 'Email', handle: 'kunal@example.com', href: 'mailto:kunal@example.com' },
-  { name: 'Instagram', handle: '@kunalgupta', href: '#' },
-  { name: 'YouTube', handle: 'Kunal Gupta', href: '#' },
-  { name: 'LinkedIn', handle: 'in/kunalgupta', href: '#' },
+  { name: 'Email', handle: 'Services@kunalgupta.site', href: 'mailto:Services@kunalgupta.site' },
+  { name: 'Instagram', handle: '@Kunal_gupta.aep', href: 'https://www.instagram.com/Kunal_gupta.aep' },
+  { name: 'Phone No.', handle: '+91 8824858599', href: 'tel:+918824858599' },
+  { name: 'LinkedIn', handle: 'in/kunalgupta', href: 'https://www.linkedin.com/in/kunalgupta' },
 ];

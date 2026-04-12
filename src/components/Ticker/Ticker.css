@@ -1,0 +1,13 @@
+.ticker { overflow:hidden; padding:11px 0; background:var(--surface); white-space:nowrap; }
+.ticker-inner { display:inline-flex; animation:ticker 25s linear infinite; width: fit-content; }
+.ticker-item {
+  display:inline-flex; align-items:center; gap:18px; padding:0 28px;
+  font-family:'Barlow Condensed',sans-serif; font-weight:700;
+  font-size:13px; letter-spacing:0.18em; text-transform:uppercase; color:var(--muted2);
+}
+.ticker-sep { width:5px; height:5px; background:var(--red-dim); transform:rotate(45deg); flex-shrink:0; }
+
+@keyframes ticker { 
+  from { transform: translateX(0) } 
+  to { transform: translateX(-50%) } 
+}

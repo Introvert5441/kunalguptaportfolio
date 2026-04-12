@@ -1,0 +1,21 @@
+.cursor {
+  position: fixed; width: 8px; height: 8px;
+  background: var(--red); border-radius: 50%;
+  pointer-events: none; z-index: 9999;
+  transform: translate(-50%,-50%);
+}
+
+.cursor-ring {
+  position: fixed; width: 30px; height: 30px;
+  border: 1px solid rgba(224,26,26,0.4); border-radius: 50%;
+  pointer-events: none; z-index: 9998;
+  transform: translate(-50%,-50%);
+  transition: width .35s cubic-bezier(.25,.46,.45,.94),
+              height .35s cubic-bezier(.25,.46,.45,.94), border-color .35s;
+}
+
+.cursor-ring.expand { width: 52px; height: 52px; border-color: rgba(224,26,26,0.12); }
+
+@media(max-width:860px) {
+  .cursor, .cursor-ring { display: none; }
+}

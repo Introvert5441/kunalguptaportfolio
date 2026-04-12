@@ -1,0 +1,86 @@
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  padding: 26px 52px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+
+nav::before {
+  content:''; position:absolute; inset:0;
+  background: linear-gradient(to bottom, rgba(8,8,8,0.95) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+.nav-logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800; font-size: 22px;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--white); z-index: 1;
+}
+
+.nav-logo span { color: var(--red); }
+
+.nav-links { display: flex; gap: 36px; list-style: none; z-index: 1; }
+
+.nav-links a {
+  font-family: 'DM Mono', monospace; font-size: 9.5px;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none; transition: color .25s;
+}
+
+.nav-links a:hover { color: var(--red); }
+
+.nav-hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  z-index: 201;
+  padding: 4px;
+}
+
+.bar {
+  width: 24px;
+  height: 1.5px;
+  background: var(--white);
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.bar1.open { transform: translateY(6.5px) rotate(45deg); }
+.bar2.open { opacity: 0; }
+.bar3.open { transform: translateY(-6.5px) rotate(-45deg); }
+
+.nav-mobile-menu {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(8,8,8,0.98);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  z-index: 200;
+}
+
+.nav-mobile-menu.open { display: flex; }
+
+.nav-mobile-menu a {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 800;
+  font-size: 36px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--white);
+  text-decoration: none;
+  transition: color 0.25s;
+}
+
+.nav-mobile-menu a:hover { color: var(--red); }
+
+@media(max-width:860px) {
+  nav { padding: 18px 20px; }
+  .nav-links { display: none; }
+  .nav-hamburger { display: flex; }
+}

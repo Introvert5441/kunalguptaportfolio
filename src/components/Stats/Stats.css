@@ -19,7 +19,7 @@
 .stat-num span { color:var(--red); }
 .stat-label {
   font-family:'DM Mono',monospace; font-size:9px;
-  letter-spacing:0.2em; text-transform:uppercase; color:var(--muted); margin-top:5px;
+  letter-spacing:0.2em; text-transform:uppercase; color:#ffffff; margin-top:5px;
 }
 
 @media(max-width:860px) {

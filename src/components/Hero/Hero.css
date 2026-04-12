@@ -54,7 +54,7 @@
 .hero-sub {
   font-family:'Barlow Condensed',sans-serif; font-weight:600;
   font-size: clamp(13px, 1.4vw, 18px);
-  letter-spacing:0.16em; text-transform:uppercase; color: var(--muted);
+  letter-spacing:0.16em; text-transform:uppercase; color: #ffffff;
   margin-top:14px;
   opacity:0; animation: fadeUp .7s .45s forwards;
 }
@@ -65,7 +65,7 @@
 }
 .hero-bio {
   font-size: clamp(13px, 1vw, 15px); line-height:1.8;
-  color: var(--muted); font-weight:400;
+  color: #ffffff; font-weight:400;
   text-align:right; max-width:320px;
 }
 .hero-actions { display:flex; gap:12px; align-items:center; }
@@ -78,7 +78,7 @@
 }
 .btn-red:hover { background:#ff2828; }
 .btn-ghost {
-  padding:12px 26px; border:1px solid var(--border2); color:var(--muted);
+  padding:12px 26px; border:1px solid var(--border2); color:#ffffff;
   font-family:'Barlow Condensed',sans-serif; font-weight:700;
   font-size:13px; letter-spacing:0.18em; text-transform:uppercase;
   text-decoration:none; transition:border-color .25s, color .25s; cursor:none;

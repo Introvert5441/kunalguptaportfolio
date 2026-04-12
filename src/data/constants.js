@@ -13,7 +13,7 @@ export const STATS = [
 ];
 
 export const TICKER_ITEMS = [
-  'Brand Films', 'Color Grading', 'Reels & Shorts', 'Motion Graphics', 
+  'Brand Films', 'Color Grading', 'Reels & Shorts', 'Motion Graphics',
   'Music Videos', 'Documentary', 'Commercial Ads', 'Social Content'
 ];
 
@@ -34,8 +34,9 @@ export const CATEGORIES = [
   { name: 'Ad Campaign Videos', count: '0 Projects', icon: '<path d="M4 4h16v12H4z"/><path d="M9 15v3M15 15v3M9 18h6"/><path d="M10 8l4 2-4 2V8z"/>' },
   { name: 'Aesthetics Edits', count: '0 Projects', icon: '<circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 3"/>' },
   { name: 'Motion Graphics', count: '0 Projects', icon: '<path d="M5 12h14M12 5l7 7-7 7"/>' },
-  { name: 'Documentary Edits', count: '0 Projects', icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>' },
   { name: 'Seekho App Videos', count: '0 Projects', icon: '<circle cx="12" cy="12" r="9"/><path d="M10 9l6 3-6 3V9z"/>' },
+  { name: 'Some Graphics Work', count: '0 Projects', icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>' },
+
 ];
 
 export const BRANDS = [

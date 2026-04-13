@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../../components/Navbar/Navbar';
 import Cursor from '../../components/Cursor/Cursor';
@@ -9,12 +9,21 @@ const CategoryPage = () => {
   const { slug } = useParams();
   const [mutedIndex, setMutedIndex] = useState(null);
 
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [slug]);
+
   const formatTitle = (slug) => {
     return slug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
   };
 
+  const isVideo = (url) => {
+    return url.match(/\.(mp4|webm|ogg|mov)(\?|$)/i);
+  };
+
   const title = formatTitle(slug || '');
-  const reels = categoryReels[slug] || [];
+  const allReels = categoryReels[slug] || [];
+  const reels = allReels.filter(r => r.url && r.url !== 'https://your-video-link-here.mp4');
 
   const toggleMute = (index) => {
     setMutedIndex(prev => prev === index ? null : index);
@@ -44,20 +53,31 @@ const CategoryPage = () => {
         <div className="work-grid">
           {reels.map((reel, i) => (
             <div key={i} className="work-card-placeholder">
-              <video
-                src={reel.url}
-                autoPlay
-                loop
-                muted={mutedIndex !== i}
-                playsInline
-                className="work-card-video"
-              />
-              <button
-                className="work-mute-btn"
-                onClick={() => toggleMute(i)}
-              >
-                {mutedIndex === i ? '🔊' : '🔇'}
-              </button>
+              {isVideo(reel.url) ? (
+                <>
+                  <video
+                    src={reel.url}
+                    autoPlay
+                    loop
+                    muted={mutedIndex !== i}
+                    playsInline
+                    className="work-card-video"
+                  />
+                  <button
+                    className="work-mute-btn"
+                    onClick={() => toggleMute(i)}
+                  >
+                    {mutedIndex === i ? '🔊' : '🔇'}
+                  </button>
+                </>
+              ) : (
+                <img
+                  src={reel.url}
+                  alt={`Project ${i + 1}`}
+                  className="work-card-video"
+                  loading="lazy"
+                />
+              )}
             </div>
           ))}
         </div>

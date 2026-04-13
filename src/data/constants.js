@@ -8,7 +8,7 @@ export const NAV_LINKS = [
 export const STATS = [
   { num: '4', suffix: '+', label: 'Years Editing' },
   { num: '250', suffix: '+', label: 'Projects Done' },
-  { num: '50', suffix: 'M', label: 'Combined Views' },
+  { num: '50', suffix: 'M+', label: 'Combined Views' },
   { num: '40', suffix: '+', label: 'Brands Worked With' },
 ];
 
@@ -54,6 +54,6 @@ export const RESULTS = [
 export const CONTACT_CHANNELS = [
   { name: 'Email', handle: 'Services@kunalgupta.site', href: 'mailto:Services@kunalgupta.site' },
   { name: 'Instagram', handle: '@Kunal_gupta.aep', href: 'https://www.instagram.com/Kunal_gupta.aep' },
-  { name: 'Phone No.', handle: '+91 8824858599', href: 'tel:+918824858599' },
+{ name: 'WhatsApp', handle: '+91 8824858599', href: 'https://wa.me/918824858599' },
   { name: 'LinkedIn', handle: 'in/kunalgupta', href: 'https://www.linkedin.com/in/kunalgupta' },
 ];

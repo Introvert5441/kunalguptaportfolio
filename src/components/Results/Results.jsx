@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef, useEffect } from 'react';
 import './Results.css';
 
 const images = [
@@ -12,6 +12,40 @@ const images = [
 ];
 
 const Results = () => {
+  const trackRef = useRef(null);
+  const animRef = useRef(null);
+  const posRef = useRef(0);
+  const pausedRef = useRef(false);
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
+
+    const speed = 1;
+
+    const animate = () => {
+      if (!pausedRef.current) {
+        posRef.current -= speed;
+        const half = track.scrollWidth / 3;
+        if (Math.abs(posRef.current) >= half) {
+          posRef.current = 0;
+        }
+        track.style.transform = `translateX(${posRef.current}px)`;
+      }
+      animRef.current = requestAnimationFrame(animate);
+    };
+
+    animRef.current = requestAnimationFrame(animate);
+
+    const container = track.parentElement;
+    container.addEventListener('mouseenter', () => pausedRef.current = true);
+    container.addEventListener('mouseleave', () => pausedRef.current = false);
+
+    return () => {
+      cancelAnimationFrame(animRef.current);
+    };
+  }, []);
+
   return (
     <section id="results">
       <div className="sec-label"><span className="n">02</span> Client Results</div>
@@ -22,23 +56,17 @@ const Results = () => {
         </p>
       </div>
       <div className="results-carousel reveal rd2">
-        <div className="results-marquee">
-          {[...Array(2)].map((_, idx) => (
-            <React.Fragment key={idx}>
-              {images.map((src, i) => (
-                <div key={`${idx}-${i}`} className="reel-card">
-                  <img
-                    src={src}
-                    alt={`Reel ${i + 1}`}
-                    className="reel-img"
-                    onError={(e) => {
-                      e.target.style.display = 'none';
-                      e.target.parentElement.classList.add('error');
-                    }}
-                  />
-                </div>
-              ))}
-            </React.Fragment>
+        <div className="results-marquee" ref={trackRef}>
+          {[...images, ...images, ...images].map((src, i) => (
+            <div key={i} className="reel-card">
+              <img
+                src={src}
+                alt={`Reel ${i + 1}`}
+                className="reel-img"
+                loading="eager"
+                onError={(e) => { e.target.style.display = 'none'; }}
+              />
+            </div>
           ))}
         </div>
       </div>

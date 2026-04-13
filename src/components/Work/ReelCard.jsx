@@ -1,16 +1,15 @@
-import React, { useRef, useState } from 'react';
+import React, { useRef } from 'react';
 
-const ReelCard = ({ reel, index }) => {
+const ReelCard = ({ reel, index, isMuted, onToggleMute }) => {
   const videoRef = useRef(null);
-  const [muted, setMuted] = useState(true);
 
-  const toggleMute = (e) => {
+  const handleToggle = (e) => {
     e.preventDefault();
     e.stopPropagation();
-    setMuted(prev => {
-      videoRef.current.muted = !prev;
-      return !prev;
-    });
+    if (videoRef.current) {
+      videoRef.current.muted = !isMuted;
+    }
+    onToggleMute();
   };
 
   return (
@@ -21,16 +20,14 @@ const ReelCard = ({ reel, index }) => {
         className="reel-video"
         autoPlay
         loop
-        muted
+        muted={isMuted}
         playsInline
       />
       <div className="reel-bar"></div>
       <div className="reel-num">{String(index + 1).padStart(2, '0')}</div>
       <div className="reel-overlay">
-        <div className="reel-title">{reel.title}</div>
-        <div className="reel-meta">{reel.meta}</div>
-        <button className="reel-mute-btn" onClick={toggleMute}>
-          {muted ? '🔇' : '🔊'}
+        <button className="reel-mute-btn" onClick={handleToggle}>
+          {isMuted ? '🔇' : '🔊'}
         </button>
       </div>
     </div>

@@ -6,10 +6,10 @@ export const NAV_LINKS = [
 ];
 
 export const STATS = [
-  { num: '4', suffix: '+', label: 'Years Editing' },
-  { num: '250', suffix: '+', label: 'Projects Done' },
-  { num: '50', suffix: 'M+', label: 'Combined Views' },
-  { num: '40', suffix: '+', label: 'Brands Worked With' },
+  { num: '5', suffix: '+', label: 'Years Editing' },
+  { num: '300', suffix: '+', label: 'Projects Done' },
+  { num: '51', suffix: 'M+', label: 'Combined Views' },
+  { num: '50', suffix: '+', label: 'Brands Worked With' },
 ];
 
 export const TICKER_ITEMS = [
@@ -18,11 +18,11 @@ export const TICKER_ITEMS = [
 ];
 
 export const REELS = [
+  { url: 'https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1784524464/Draft_1_1_lgjsnu.mp4' },
+  { url: 'https://res.cloudinary.com/darzl5owx/video/upload/v1784524189/Claude_Sucks_jhu708.mp4' },
   { url: 'https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977751/Draft_2nd_cq7ymv.mp4' },
   { url: 'https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977574/Explainer_4_dlhvt3.mp4' },
   { url: 'https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977750/Final_Draft_Infographic_tgtxhw.mp4' },
-  { url: 'https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977583/Explainer_3_lihqs7.mp4' },
-  { url: 'https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977405/overseas_1_olr12l.mp4' },
   { url: 'https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977577/Explainer_5_vxpill.mp4' },
   { url: 'https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977393/overseas_9_mv22by.mp4' },
 ];
@@ -34,7 +34,7 @@ export const CATEGORIES = [
   { name: 'Ad Campaign Videos', count: '0 Projects', icon: '<path d="M4 4h16v12H4z"/><path d="M9 15v3M15 15v3M9 18h6"/><path d="M10 8l4 2-4 2V8z"/>' },
   { name: 'Aesthetics Edits', count: '0 Projects', icon: '<circle cx="12" cy="12" r="9"/><path d="M12 3v9l6 3"/>' },
   { name: 'Motion Graphics', count: '0 Projects', icon: '<path d="M5 12h14M12 5l7 7-7 7"/>' },
-  { name: 'Seekho App Videos', count: '0 Projects', icon: '<circle cx="12" cy="12" r="9"/><path d="M10 9l6 3-6 3V9z"/>' },
+  { name: 'AI UGC Videos', count: '0 Projects', icon: '<circle cx="12" cy="12" r="9"/><path d="M10 9l6 3-6 3V9z"/>' },
   { name: 'Some Graphics Work', count: '0 Projects', icon: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>' },
 
 ];

@@ -1,6 +1,27 @@
 {
   "talking-head-videos": [
     {
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524464/Draft_1_1_lgjsnu.mp4"
+    },
+    {
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524189/Claude_Sucks_jhu708.mp4"
+    },
+    {
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524460/Demo_Video_1_ahxexo.mp4"
+    },
+    {
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524449/Assignment_Kunal.Gupta_Pixelgate-cleaned_zedjvd.mp4"
+    },
+    {
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524213/Talking_Head_2_gmtmzj.mp4"
+    },
+    {
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524198/Talking_Head_Little_Grins_kexomx.mp4"
+    },
+    {
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524195/Assignment_Kunal.Gupta_Pixelgate-cleaned_thmpb1.mp4"
+    },
+    {
       "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977574/Explainer_4_dlhvt3.mp4"
     },
     {
@@ -8,9 +29,6 @@
     },
     {
       "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977751/Draft_2nd_cq7ymv.mp4"
-    },
-    {
-      "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977590/Explainer_1_jyyzzl.mp4"
     },
     {
       "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977583/Explainer_3_lihqs7.mp4"
@@ -82,7 +100,7 @@
       "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977417/MAG_uquqqk.mp4"
     }
   ],
-  "aesthetics": [
+  "aesthetics-edits": [
     {
       "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977159/luxury_5_hjjhfn.mp4"
     },
@@ -119,15 +137,18 @@
       "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1776016965/IMG_0462_yhywqf.mov"
     }
   ],
-  "seekho-app-videos": [
+  "ai-ugc-videos": [
     {
-      "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977414/seekkho_5_pxywsn.mp4"
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524464/Draft_1_1_lgjsnu.mp4"
     },
     {
-      "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977406/seekkho_2_folklh.mp4"
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524189/Claude_Sucks_jhu708.mp4"
+    },
+     {
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524195/Assignment_Kunal.Gupta_Pixelgate-cleaned_thmpb1.mp4"
     },
     {
-      "url": "https://res.cloudinary.com/darzl5owx/video/upload/q_auto/f_auto/v1775977393/seekkho_1_kcrxmd.mp4"
+      "url": "https://res.cloudinary.com/darzl5owx/video/upload/v1784524449/Assignment_Kunal.Gupta_Pixelgate-cleaned_zedjvd.mp4"
     }
   ],
   "some-graphics-work": [

@@ -1,9 +1,58 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import Navbar from '../../components/Navbar/Navbar';
 import Cursor from '../../components/Cursor/Cursor';
 import categoryReels from '../../data/categoryReels.json';
 import './CategoryPage.css';
+
+const CategoryVideoCard = ({ reel, isMuted, onToggleMute }) => {
+  const videoRef = useRef(null);
+  const [progress, setProgress] = useState(0);
+
+  const handleTimeUpdate = () => {
+    if (videoRef.current && videoRef.current.duration) {
+      const p = (videoRef.current.currentTime / videoRef.current.duration) * 100;
+      setProgress(p);
+    }
+  };
+
+  const handleSeek = (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (videoRef.current && videoRef.current.duration) {
+      const rect = e.currentTarget.getBoundingClientRect();
+      const clickX = e.clientX - rect.left;
+      const width = rect.width;
+      const newTime = (clickX / width) * videoRef.current.duration;
+      videoRef.current.currentTime = newTime;
+      setProgress((clickX / width) * 100);
+    }
+  };
+
+  return (
+    <>
+      <video
+        ref={videoRef}
+        src={reel.url}
+        autoPlay
+        loop
+        muted={isMuted}
+        playsInline
+        className="work-card-video"
+        onTimeUpdate={handleTimeUpdate}
+      />
+      <button
+        className="work-mute-btn"
+        onClick={onToggleMute}
+      >
+        {isMuted ? '🔊' : '🔇'}
+      </button>
+      <div className="reel-progress-wrap" onClick={handleSeek}>
+        <div className="reel-progress-bar" style={{ width: `${progress}%` }}></div>
+      </div>
+    </>
+  );
+};
 
 const CategoryPage = () => {
   const { slug } = useParams();
@@ -54,22 +103,11 @@ const CategoryPage = () => {
           {reels.map((reel, i) => (
             <div key={i} className="work-card-placeholder">
               {isVideo(reel.url) ? (
-                <>
-                  <video
-                    src={reel.url}
-                    autoPlay
-                    loop
-                    muted={mutedIndex !== i}
-                    playsInline
-                    className="work-card-video"
-                  />
-                  <button
-                    className="work-mute-btn"
-                    onClick={() => toggleMute(i)}
-                  >
-                    {mutedIndex === i ? '🔊' : '🔇'}
-                  </button>
-                </>
+                <CategoryVideoCard
+                  reel={reel}
+                  isMuted={mutedIndex !== i}
+                  onToggleMute={() => toggleMute(i)}
+                />
               ) : (
                 <img
                   src={reel.url}
